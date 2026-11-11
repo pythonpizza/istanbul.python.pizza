@@ -37,9 +37,9 @@
   until: "2026-11-14T11:55:00+03:00"
   language: EN
 
-- id: talk-ogulcan-dogan
-  title: "LazyTown: Sportacus Kadar Hızlı, Robbie Rotten Kadar Tembel"
-  speakerIds: [ogulcan-dogan]
+- id: talk-duhan-gunsel
+  title: "MicroPython with hardware and e-ink"
+  speakerIds: [duhan-gunsel]
   when: "2026-11-14T11:57:00+03:00"
   until: "2026-11-14T12:07:00+03:00"
   language: TR
@@ -117,9 +117,9 @@
   when: "2026-11-14T15:22:00+03:00"
   until: "2026-11-14T15:42:00+03:00"
 
-- id: talk-duhan-gunsel
-  title: "MicroPython with hardware and e-ink"
-  speakerIds: [duhan-gunsel]
+- id: talk-ogulcan-dogan
+  title: "LazyTown: Sportacus Kadar Hızlı, Robbie Rotten Kadar Tembel"
+  speakerIds: [ogulcan-dogan]
   when: "2026-11-14T15:42:00+03:00"
   until: "2026-11-14T15:52:00+03:00"
   language: TR
