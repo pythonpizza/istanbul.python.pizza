@@ -5,6 +5,7 @@
 const cfpUrl = "https://forms.gle/41Zpwh2N2uS4P1RB8";
 const ticketsUrl =
   "https://kommunity.com/pythonturkiye/events/python-pizza-istanbul-4fa122d9";
+const livestreamUrl = "https://youtube.com/live/81Lv0u_FB68";
 
 export const event = {
   name: "Python Pizza Istanbul",
@@ -41,7 +42,7 @@ export const event = {
       id: "schedule",
       label: "See the schedule 📅",
       href: "#schedule",
-      variant: "inverted" as const,
+      variant: "outline" as const,
       floating: false,
     },
     {
@@ -49,6 +50,13 @@ export const event = {
       label: "Get your ticket! 🎟️",
       href: ticketsUrl,
       variant: "outline" as const,
+      floating: true,
+    },
+    {
+      id: "livestream",
+      label: "Watch the livestream 🔴",
+      href: livestreamUrl,
+      variant: "inverted" as const,
       floating: true,
     },
   ],
