@@ -11,7 +11,7 @@ export default defineConfig({
     "/about": "/#about",
     "/schedule": "/#schedule",
     "/sponsors": "/#sponsors",
-    "/compact": "/compact-schedule",
+    "/compact": "/compact-agenda",
     "/program": "/#schedule",
     "/organizers": "/#organizers",
     "/venue": "/#venue",

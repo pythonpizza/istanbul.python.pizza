@@ -23,7 +23,7 @@
   until: "2026-11-14T11:15:00+03:00"
 
 - id: keynote-lysandros-nikolaou
-  title: "Keynote - TBA"
+  title: "Pull the Thread: curious minds in the age of AI"
   speakerIds: [lysandros-nikolaou]
   when: "2026-11-14T11:15:00+03:00"
   until: "2026-11-14T11:40:00+03:00"
@@ -84,7 +84,7 @@
   isHighlight: true
 
 - id: keynote-ayse-bilge-ince
-  title: "Keynote - TBA"
+  title: "My prior was wrong"
   speakerIds: [ayse-bilge-ince]
   when: "2026-11-14T14:17:00+03:00"
   until: "2026-11-14T14:42:00+03:00"

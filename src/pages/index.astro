@@ -11,6 +11,7 @@ import Base from "@layouts/Base.astro";
 import AboutContent from "@prose/about.mdx";
 // import CfpContent from "@prose/cfp.mdx";
 import CocContent from "@prose/coc.mdx";
+import HelpUsContent from "@prose/help-us.mdx";
 import Hero from "@sections/Hero.astro";
 import Keynoters from "@sections/Keynoters.astro";
 import Organizers from "@sections/Organizers.astro";
@@ -48,7 +49,7 @@ const twitter = socials.find((s) => s.handle);
   </div>
   <main>
     <Hero />
-    <Section id="about" title={`Python Pizza is Coming to ${event.city}!`}>
+    <Section id="about" title={`Thank you, ${event.city}! 🍕`}>
       <Prose><AboutContent /></Prose>
     </Section>
     <Keynoters />
@@ -63,6 +64,9 @@ const twitter = socials.find((s) => s.handle);
       </div>
     </Section> */}
     <Organizers />
+    <Section id="get-involved" title="Get involved with Python Türkiye">
+      <Prose class="[&_ul]:w-fit [&_ul]:mx-auto [&_ul]:my-6 [&_ul]:text-left"><HelpUsContent /></Prose>
+    </Section>
     <Section id="coc" title="Code of Conduct">
       <Prose class="text-left [&_ul]:list-none [&_ul]:pl-0"><CocContent /></Prose>
     </Section>

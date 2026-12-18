@@ -11,13 +11,7 @@ const sponsors = (await getCollection("sponsors")).sort(
 
 <Section id="sponsors" title="Sponsors" size="lg">
   <Prose class="text-center">
-    <p>
-      We are looking for sponsors for {event.name}! If you
-      are interested in sponsoring, please reach out to us at&nbsp;
-      <a href={`mailto:${event.contactEmail}?subject=Sponsoring ${event.name}`}>
-        {event.contactEmail}
-      </a>.
-    </p>
+    <p>Thank you to our sponsors for making {event.name} possible! 💛</p>
   </Prose>
   <div class="sponsors" style={`--n: ${sponsors.length}`}>
     <div class="track">
