@@ -68,6 +68,7 @@ const sessionSchema = z.object({
   isHighlight: z.boolean().optional(),
   description: z.string().optional(),
   language: z.enum(["EN", "TR"]).optional(),
+  videoUrl: z.url().optional(),
 });
 
 const schedule = defineCollection({

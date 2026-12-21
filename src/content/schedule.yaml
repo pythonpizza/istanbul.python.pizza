@@ -23,7 +23,7 @@
   until: "2026-11-14T11:15:00+03:00"
 
 - id: keynote-lysandros-nikolaou
-  title: "Keynote - TBA"
+  title: "Pull the Thread: curious minds in the age of AI"
   speakerIds: [lysandros-nikolaou]
   when: "2026-11-14T11:15:00+03:00"
   until: "2026-11-14T11:40:00+03:00"
@@ -84,7 +84,7 @@
   isHighlight: true
 
 - id: keynote-ayse-bilge-ince
-  title: "Keynote - TBA"
+  title: "My prior was wrong"
   speakerIds: [ayse-bilge-ince]
   when: "2026-11-14T14:17:00+03:00"
   until: "2026-11-14T14:42:00+03:00"
@@ -145,7 +145,15 @@
 
 - id: lightning-talks
   title: "Lightning Talks ⚡️"
-  description: "Talks submitted and picked on the day of the event! Got a project, an idea or a fun Python trick to share with the community? Bring it to the stage, 5 minutes max."
+  description: |-
+    Talks submitted and picked on the day of the event, 5 minutes each:
+
+    - **Bilge Bostanbaşı**: feast: Restoran keşif uygulaması
+    - **Ayşegül Aydoğan Oğuz**: Mock'lama, Fake yaz.
+    - **Can Ahmet Özgüven**: The Gray Area - Modern Web Scraping with Python
+    - **Ali Daghighi**: When YAML Lies: The Bug(?) That Deletes Itself
+    - **Lysandros Nikolaou**: sys.monitoring: Low-impact monitoring for CPython
+    - **Rimantas Zukaitis**: The weird ways AI is changing us
   when: "2026-11-14T16:40:00+03:00"
   until: "2026-11-14T17:00:00+03:00"
 

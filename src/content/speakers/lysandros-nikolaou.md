@@ -1,6 +1,6 @@
 ---
 name: Lysandros Nikolaou
-tagline: CPython Core Team Member & PyCon Greece Organizer
+tagline: CPython Core Team Member · Python@HRT · PyCon Greece Organizer
 image: ../../assets/speakers/lysandros-nikolaou.webp
 keynoter: true
 order: 1

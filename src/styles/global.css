@@ -80,7 +80,7 @@
     @apply text-lg md:text-xl leading-normal;
   }
   .prose-content p {
-    @apply mb-0;
+    @apply mb-2 last:mb-0;
   }
   .prose-content a {
     @apply text-primary underline;
